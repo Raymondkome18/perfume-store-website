@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Perfumes - Scent Lab</title>
+  <link rel="stylesheet" href="Men.css">
+  
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar">
+  <h2 class="logo">Scent <span>Lab</span></h2>
+
+  <ul class="nav-links">
+    <a href="home.html">Home</a>
+    <!-- SHOP MEN -->
+    <li class="dropdown">
+      <a>Shop Men</a>
+      <ul class="dropdown-menu">
+         <li class="view-all">
+          <a href="Men.html">View All Men →</a>
+        </li>
+      </ul>
+    </li>
+
+    <!-- SHOP WOMEN -->
+    <li class="dropdown">
+      <a href="#">Shop Women</a>
+      <ul class="dropdown-menu">
+        <li class="view-all">
+          <a href="Women.html">View All Women →</a>
+        </li>
+      </ul>
+    </li>
+     <a href="cart.html">Cart</a>
+  </ul>
+ </nav>
+
+ <div class="content">
+    <!-- Sidebar for brand filters -->
+    <div class="sidebar">
+      <h3>Filter by Brand</h3>
+      <button onclick="filterProducts('brand', 'all')">All Brands</button>
+      <button onclick="filterProducts('brand', 'lattafa')">Lattafa</button>
+      <button onclick="filterProducts('brand', 'Afnan')">Afnan</button>
+      <button onclick="filterProducts('brand', 'Rasasi')">Rasasi</button>
+      <button onclick="filterProducts('brand', 'Dior')">Dior</button>
+      <button onclick="filterProducts('brand', 'Armaf')">Armaf</button>
+      <button onclick="filterProducts('brand', 'Saint Laurent')">Saint Laurent</button>
+      <button onclick="filterProducts('brand', 'Tom Ford')">Tom Ford</button>
+      <button onclick="filterProducts('brand', 'Creed Aventus')">Creed Aventus</button>
+      <button onclick="filterProducts('brand', 'Chanel')">Chanel</button>
+      <!-- Add more brands here -->
+    </div>
+ 
+    <!-- Products -->
+     <section class="best-sellers">
+  <div class="best-sellers-container">
+
+    <div class="best-sellers-card" data-brand="Versace">
+        <img src="https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/80/0831914/2.jpg?9586" alt="Versace Eros">
+        <div class="best-sellers-info">
+            <h3>Versace Eros</h3>
+            <p><strong>Scent Profile:</strong>Sweet, fresh, minty (mint, vanilla, apple)</p>
+            <p class="price"><strong>Price : </strong>₦180,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+  
+    <div class="best-sellers-card" data-brand="lattafa">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkVEJhVlw3pCB1it8acqOmw4rZHirQd6B-YQ&s" alt="lattafa asad">
+      <div class="best-sellers-info">
+      <h3>Lattafa Asad EDP 100ml</h3>
+      <p><strong>Scent Profile :</strong></p>
+      <p class="price"><strong>Price : </strong>₦45,000</p>
+      </div>
+      <button class="order-btn">Add to Cart</button>
+    </div>
+
+
+    <div class="best-sellers-card" data-brand="Dior">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkVEJhVlw3pCB1it8acqOmw4rZHirQd6B-YQ&s" alt="dior sauvage picture">
+        <div class="best-sellers-info">
+            <h3>Dior Sauvage Eau de Parfum</h3>
+            <p><strong>Scent Profile :</strong> Fresh, spicy, woody (bergamot, pepper, ambroxan, vanilla)</p>
+            <p class="price"><strong>Price : </strong>₦300,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+    <div class="best-sellers-card" data-brand="Chanel">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmC7-BGTY793ZJGPeP-rHoi46UQsZE1AIOig&s" alt="chanel perfume picture">
+        <div class="best-sellers-info">
+            <h3>Bleu de Chanel Eau de Parfum</h3>
+            <p><strong>Scent Profile :</strong>Citrus, woody, slightly smoky (grapefruit, incense, sandalwood)</p>
+            <p class="price"><strong>Price : </strong>₦280,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+    <div class="best-sellers-card" data-brand="Baccarat">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-hutMFX6i6r6xtwcsZDUgl8JiX6vNgcY6QA&s" alt="Barracat perfume">
+        <div class="best-sellers-info">
+            <h3>Baccarat Rouge 540</h3>
+            <p><strong>Scent Profile:</strong>Sweet, airy, amber (saffron, ambergris, woody notes)</p>
+            <p class="price"><strong>Price : </strong>₦600,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+    <div class="best-sellers-card" data-brand="Saint Laurent">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpIWxKwtviEn7ceZjd4PVYdnrL8hsveeKb4A&s" alt="YSL Y PERFUME">
+        <div class="best-sellers-info">
+            <h3>YSL Y Eau de Parfum</h3>
+            <p><strong>Scent Profile:</strong>Fresh, sweet, aromatic (apple, sage, tonka bean)</p>
+            <p class="price"><strong>Price : </strong>₦220,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+    <div class="best-sellers-card" data-brand="Creed Aventus">
+        <img src="https://www.creedfragrances.co.uk/cdn/shop/files/CREED_CLASSICS_AVENTUS_4x5_c93e20c5-5f0c-40da-b5c2-dac8d78b1437.jpg?v=1747044339&width=750" alt="Creed Aventus Picture">
+        <div class="best-sellers-info">
+            <h3>Creed Aventus</h3>
+            <p><strong>Scent Profile:</strong>Fruity, smoky, woody (pineapple, birch, musk)</p>
+            <p class="price"><strong>Price : </strong>₦400,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+    <div class="best-sellers-card" data-brand="Tom ford">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9zb-zOqoMN4yz7NjEWSPnelcf2Ig8yWN4FQ&s" alt="Tom Ford Oud Wood">
+        <div class="best-sellers-info">
+            <h3>Tom Ford Oud Wood</h3>
+            <p><strong>Scent Profile:</strong>Woody, spicy, oud (oud, cardamom, sandalwood)</p>
+            <p class="price"><strong>Price : </strong>₦300,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+    <div class="best-sellers-card" data-brand="Afnan">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVC85vjJ62ZZA-raoeiNns1KAJ5mChfCCOsw&s" alt="Afnan 9pm night out">
+        <div class="best-sellers-info">
+            <h3>Afnan 9pm Night Out</h3>
+            <p><strong>Scent Profile:</strong>A sweet, fruity, and warm vanilla scent with a slightly spicy, bold nighttime vibe.</p>
+            <p class="price"><strong>Price : </strong>₦80,000</p>
+        </div>
+        <button class="order-btn">Add To Cart</button>
+    </div>
+
+  </div>
+</section>
+        </div>
+  <script src="script.js"></script>
+</body>
+</html>
